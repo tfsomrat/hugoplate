@@ -1,6 +1,6 @@
 ---
 title: "How to build an Application with modern Technology"
-meta_title: "Shared title"
+meta_title: "Shared title draft"
 description: "this is meta description"
 date: 2022-04-04T05:00:00.000Z
 image: "/images/image-placeholder.png"
