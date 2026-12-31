@@ -13,7 +13,7 @@ tags:
   - tailwind
 draft: false
 ---
-Our new showroom opens on Monday, March 8. Stop by between 9 am and 6 pm to see the spring collection in person.
+Our new showroom opens on Monday, March 8. Stop by between 9 am and 6 pm to see the spring collection in person. Coffee is on us.
 
 ## What to expect
 
