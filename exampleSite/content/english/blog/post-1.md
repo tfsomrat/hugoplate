@@ -13,12 +13,18 @@ tags:
   - tailwind
 draft: false
 ---
-Our new showroom opens on Monday, March 8. Stop by between 9 am and 6 pm to see the spring collection in person.
+Nemo vel ad consectetur namut rutrum ex, venenatis sollicitudin urna. Aliquam erat volutpat. Integer eu ipsum sem. Ut bibendum lacus vestibulumaximus suscipit.  hello Quisque vitae nibh iaculis neque blandit euismod.
 
-## What to expect
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo vel ad consectetur ut aperiam. Itaque eligendi natus aperiam? Excepturi repellendus consequatur quibusdam optio expedita praesentium est adipisci dolorem ut eius!
 
-We kept the space simple: natural light, local wood, and room to sit down with your plans. The team will be there all week to answer questions.
+This is a text[^1].
 
-## Before you visit
+## Creative Design
 
-Parking is free behind the building. If you are bringing a larger group, please call ahead so we can save you a table.
+Nam ut rutrum ex, venenatis sollicitudin urna. Aliquam erat volutpat. Integer eu ipsum sem. Ut bibendum lacus vestibulum maximus suscipit. Quisque vitae nibh iaculis neque blandit euismod.
+
+> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo vel ad consectetur ut aperiam. Itaque eligendi natus aperiam? Excepturi repellendus consequatur quibusdam optio expedita praesentium est adipisci dolorem ut eius!
+
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo vel ad consectetur ut aperiam. Itaque eligendi natus aperiam? Excepturi repellendus consequatur quibusdam optio expedita praesentium est adipisci dolorem ut eius!
+
+[^1]: This is a reference.
